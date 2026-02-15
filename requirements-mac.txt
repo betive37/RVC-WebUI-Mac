@@ -1,0 +1,13 @@
+# Apple Silicon (M-series) environment for RVC WebUI
+# fairseq 0.12.2 metadata is incompatible with pip>=24.1
+# Install with: python -m pip install --upgrade "pip<24.1" "setuptools<81" wheel
+# aria2 python wheel is not supported on macOS; it is skipped via environment marker
+# librosa 0.9.1 imports pkg_resources; keep setuptools below 81 for compatibility
+# Use this file with Python 3.10.
+# For Python 3.11+, install from requirements-py311.txt instead.
+
+-r requirements.txt
+
+setuptools<81
+
+onnxruntime==1.18.1

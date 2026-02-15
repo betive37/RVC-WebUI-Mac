@@ -1,0 +1,13 @@
+assets/
+
+.venv/
+venv/
+env/
+ENV/
+.venv-check/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
